@@ -28,8 +28,8 @@ Funciones anónimas como argumentos
 
 Funciones anónimas de orden superior
 
-1. map 
-2. filter
+- `map` 
+- `filter`
 
 ## Comparación con funciones con nombre que hemos visto. 
 
