@@ -84,6 +84,42 @@
 
 
 ## Comparación con funciones con nombre que hemos visto. 
+- `sum`
+
+Con nombre: Declaramos la función “sum” usando “def” para sumar dos números enteros, se puede reutilizar “sum ” en varias partes del codigo
+> def sum(a: Int, b: Int): Int = a + b 
+
+> val resultado = sum(3, 5) 
+
+> Resultado: 8
+
+Sin Nombre: La versión anónima no tiene nombre y se suele definir directamente en la expresión donde se necesita.
+> val sum = (a: Int, b: Int) => a + b
+
+> val resultado = sum(3, 5)
+
+> Resultado: 8
+
+***
+
+- `product`
+
+Con nombre: Definimos la función “product” usando “def”, cuando queremos reutilizarlo en varias partes del código.
+
+> def product(a: Int, b: Int): Int = a * b
+
+> val resultado = product(4, 6)
+
+> Resultado: 24
+
+
+Sin Nombre: La versión anónima no tiene nombre y se suele definir cuando se necesita.
+
+> val product = (a: Int, b: Int) => a * b
+
+> val resultado = product(4, 6)
+
+> Resultado: 24
 
 ### Transformar la siguiente función con nombre a sin nombre
-> def f(n: Int) = (1 to n).product 
+* def f(n: Int) = (1 to n).product 
