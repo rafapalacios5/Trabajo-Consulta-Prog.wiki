@@ -1,11 +1,11 @@
 # Trabajo Consulta
 
 ## Funciones sin nombre y como se implementan en Scala.
-Funciones sin nombre sencillas
+**Funciones sin nombre sencillas**
 - `Sum` es una variable que contiene una función anónima que toma dos argumentos x e y devuelve la suma de ambos.
 > val suma = (x: Int, y: Int) => x + y 
 
-Funciones anónimas en listas
+**Funciones anónimas en listas**
 
 - ` x => x * 2 ` es la función que Scala aplica a cada elemento de la lista, para multiplicar cada elemento de una lista por 2
 >val lista = List(1, 2, 3, 4)
@@ -14,7 +14,7 @@ Funciones anónimas en listas
 
 > Resultado: List(2, 4, 6, 8)
 
-Funciones anónimas con sintaxis abreviada
+**Funciones anónimas con sintaxis abreviada**
 
 - `_` representa los parámetros de la función anónima de manera implícita 
 
@@ -22,7 +22,7 @@ Funciones anónimas con sintaxis abreviada
 
 > Resultado: List(3, 6, 9, 12)
 
-Funciones anónimas como argumentos
+**Funciones anónimas como argumentos**
 
 - `x => x * x` es una función anónima que calcula el cuadrado de x
 
@@ -33,7 +33,7 @@ Funciones anónimas como argumentos
 > Resultado: 25
 
 
-Funciones anónimas de orden superior
+**Funciones anónimas de orden superior**
 
 - `map` toma cada elemento de una lista, aplica una función sobre él y devuelve una nueva lista con los resultados.
 
