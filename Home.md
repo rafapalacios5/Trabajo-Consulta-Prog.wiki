@@ -123,3 +123,5 @@ Sin Nombre: La versión anónima no tiene nombre y se suele definir cuando se ne
 
 ### Transformar la siguiente función con nombre a sin nombre
 * def f(n: Int) = (1 to n).product 
+
+val f = (n: Int) => (1 to n).product
