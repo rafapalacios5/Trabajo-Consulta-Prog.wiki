@@ -131,6 +131,6 @@ val f = (n: Int) => (1 to n).product
 
 - nidhi1352singh Seguir Mejorar. (2019, 25 de julio). Scala List filter() método con ejemplo. GeeksforGeeks. https://www.geeksforgeeks.org/scala-list-filter-method-with-example/
 
--Sharma, S. (2020, 11 de julio). Scala flatMap. EDUCBA. https://www.educba.com/scala-flatmap/
+- Sharma, S. (2020, 11 de julio). Scala flatMap. EDUCBA. https://www.educba.com/scala-flatmap/
 
 
