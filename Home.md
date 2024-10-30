@@ -2,7 +2,7 @@
 
 ## Funciones sin nombre y como se implementan en Scala.
 Funciones sin nombre sencillas
-- `Suma` es una variable que contiene una función anónima que toma dos argumentos x e y devuelve la suma de ambos.
+- `Sum` es una variable que contiene una función anónima que toma dos argumentos x e y devuelve la suma de ambos.
 > val suma = (x: Int, y: Int) => x + y 
 
 Funciones anónimas en listas
@@ -26,10 +26,55 @@ Funciones anónimas como argumentos
 
 - `x => x * x` es una función anónima que calcula el cuadrado de x
 
+> val cuadrados: (Int, Int => Int) => Int = (x, f) => f(x) 
+
+> val resultado = aplicarOperacion(5, x => x * x) 
+
+> Resultado: 25
+
+
 Funciones anónimas de orden superior
 
-- `map` 
-- `filter`
+- `map` toma cada elemento de una lista, aplica una función sobre él y devuelve una nueva lista con los resultados.
+
+> val lista = List(1, 2, 3, 4) 
+
+> val numDobles = numeros.map(x => x * 2) 
+
+> Resultado: List(2, 4, 6, 8)
+
+- `filter` evalúa cada elemento de una lista y devuelve una nueva lista que solo contiene aquellos elementos que cumplen con una condición.
+
+> val lista1 = List(5, 12, 3, 13)
+
+> val result = lista1.filter(_ < 10) 
+
+> Resultado: List(5,3)
+
+- `flatMap` devuelve una lista de listas, concatena las listas en una sola.
+
+> val palabras = List("Hola", "Scala") 
+
+> val letras = palabras.flatMap(palabra=> palabra.toList) println(letras) 
+
+> Resultado: List(h, o, l, a, s, c, a, l, a)
+
+- `reduce` aplica una operación a los elementos de una lista y los reduce a un solo valor.
+
+> val numeros = List(1, 2, 3, 4) 
+
+> val suma = numeros.reduce((x, y) => x + y) 
+
+> Resultado: 10
+
+- `fold` aplica una operación a los elementos de una lista y los reduce a un solo valor, pero permite especificar un valor inicial.
+
+> val numeros = List(1, 2, 3, 4) 
+
+> val suma = numeros.fold(10)((x, y) => x + y) 
+
+> Resultado: 20
+
 
 ## Comparación con funciones con nombre que hemos visto. 
 
