@@ -125,3 +125,12 @@ Sin Nombre: La versión anónima no tiene nombre y se suele definir cuando se ne
 * def f(n: Int) = (1 to n).product 
 
 val f = (n: Int) => (1 to n).product
+
+## Referencias 
+- Funciones Anónimas. (n.d.). Campusempresa.com. Retrieved October 30, 2024, from https://campusempresa.com/mod/scala/02-05-anonymous-functions
+
+- nidhi1352singh Seguir Mejorar. (2019, 25 de julio). Scala List filter() método con ejemplo. GeeksforGeeks. https://www.geeksforgeeks.org/scala-list-filter-method-with-example/
+
+-Sharma, S. (2020, 11 de julio). Scala flatMap. EDUCBA. https://www.educba.com/scala-flatmap/
+
+
